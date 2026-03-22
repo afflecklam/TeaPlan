@@ -1,0 +1,5 @@
+{
+  "name": "TeaPlan - 项目筹备管理系统",
+  "description": "类似OmniPlan的项目管理工具，支持任务依赖、甘特图展示及筹备计划管理。",
+  "requestFramePermissions": []
+}
